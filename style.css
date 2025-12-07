@@ -1,0 +1,54 @@
+/* Contenedor principal */
+.pantalla-principal {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  background: #f3f4f6; /* opcional: fondo igual que tus otras páginas */
+  font-family: Arial, sans-serif;
+}
+
+/* Contenedor de los cuadros */
+.menu-principal {
+  display: flex;
+  flex-wrap: wrap;  /* para que se acomoden en varias filas si la pantalla es pequeña */
+  gap: 40px;        /* espacio entre los cuadros */
+  justify-content: center;
+}
+
+/* Estilo de cada cuadro (Manual, Cuarto Ciclo, etc.) */
+.cuadro-opcion {
+  width: 260px;
+  height: 180px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: #1e3a8a;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+  border: 2px solid #2563eb;
+}
+
+/* Hover para efecto de zoom */
+.cuadro-opcion:hover {
+  transform: scale(1.05);
+  background: #2563eb;
+  color: white;
+}
+
+/* Texto secundario debajo del título del cuadro */
+.subtexto {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: normal;
+  opacity: 0.9;
+  text-align: center;
+}

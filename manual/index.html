@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora Manual de Promedio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <img src="https://trilce.ucv.edu.pe/css/images/Bienvenida01/Logotipo-UCV_Vcorta.jpg" alt="Logo" class="logo-esquina">
+
+  <h1>📘 Calculadora Manual de Promedio Académico</h1>
+
+  <div class="contenedor">
+
+    <!-- Unidad 1 -->
+    <div class="unidad">
+      <h2>Primera Unidad</h2>
+
+      <div class="input-pareja">
+        <label>Primer nota (peso): <input type="number" id="pesoEMP1" value="0.30" step="0.01" min="0" max="1"></label>
+        <label>Primer nota (nota): <input type="number" id="EMP1" min="0" max="20"></label>
+      </div>
+
+      <div class="input-pareja">
+        <label>Segunda nota (peso): <input type="number" id="pesoCL1" value="0.05" step="0.01" min="0" max="1"></label>
+        <label>Segunda nota (nota): <input type="number" id="CL1" min="0" max="20"></label>
+      </div>
+
+      <div class="input-pareja">
+        <label>Tercer nota (peso): <input type="number" id="pesoTP1" value="0.35" step="0.01" min="0" max="1"></label>
+        <label>Tercer nota (nota): <input type="number" id="TP1" min="0" max="20"></label>
+      </div>
+
+      <div class="input-pareja">
+        <label>cuarta nota (peso): <input type="number" id="pesoEP1" value="0.30" step="0.01" min="0" max="1"></label>
+        <label>Cuarta nota (nota): <input type="number" id="EP1" min="0" max="20"></label>
+      </div>
+    </div>
+
+    <!-- Unidad 2 -->
+    <div class="unidad">
+      <h2>Segunda Unidad</h2>
+
+      <div class="input-pareja">
+        <label>Primer nota (peso): <input type="number" id="pesoEP2" value="0.30" step="0.01" min="0" max="1"></label>
+        <label>Primer nota (nota): <input type="number" id="EP2" min="0" max="20"></label>
+      </div>
+
+      <div class="input-pareja">
+        <label>Segunda nota (peso): <input type="number" id="pesoTP2" value="0.35" step="0.01" min="0" max="1"></label>
+        <label>Segunda nota (nota): <input type="number" id="TP2" min="0" max="20"></label>
+      </div>
+
+      <div class="input-pareja">
+        <label>Tercer nota (peso): <input type="number" id="pesoFO2" value="0.05" step="0.01" min="0" max="1"></label>
+        <label>Tercer nota (nota): <input type="number" id="FO2" min="0" max="20"></label>
+      </div>
+
+      <div class="input-pareja">
+        <label>Cuarta nota (peso): <input type="number" id="pesoEMP2" value="0.30" step="0.01" min="0" max="1"></label>
+        <label>Cuarta nota (nota): <input type="number" id="EMP2" min="0" max="20"></label>
+      </div>
+    </div>
+
+    <!-- Unidad 3 -->
+    <div class="unidad">
+      <h2>Tercera Unidad</h2>
+
+      <div class="input-pareja">
+        <label>Primer nota (peso): <input type="number" id="pesoTP3" value="0.35" step="0.01" min="0" max="1"></label>
+        <label>Primer nota (nota): <input type="number" id="TP3" min="0" max="20"></label>
+      </div>
+
+      <div class="input-pareja">
+        <label>Segunda nota (peso): <input type="number" id="pesoCL2" value="0.05" step="0.01" min="0" max="1"></label>
+        <label>Segunda nota (nota): <input type="number" id="CL2" min="0" max="20"></label>
+      </div>
+
+      <div class="input-pareja">
+        <label>Tercer nota (peso): <input type="number" id="pesoEMP3" value="0.30" step="0.01" min="0" max="1"></label>
+        <label>Tercer nota (nota): <input type="number" id="EMP3" min="0" max="20"></label>
+      </div>
+
+      <div class="input-pareja">
+        <label>Cuarta nota (peso): <input type="number" id="pesoEF3" value="0.30" step="0.01" min="0" max="1"></label>
+        <label>Cuarta nota (nota): <input type="number" id="EF3" min="0" max="20"></label>
+      </div>
+    </div>
+
+  </div>
+
+  <button onclick="calcularPromedioManual()">Calcular Promedio</button>
+  <div id="resultados" class="resultado"></div>
+
+  <script src="manual.js"></script>
+
+      </div>
+
+  <a href="../index.html" class="volver">⬅ Volver al inicio</a>
+  </div>
+
+</body>
+</html>

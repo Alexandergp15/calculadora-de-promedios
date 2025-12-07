@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Promedio Final</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Imagen en la esquina -->
+  <img src="https://trilce.ucv.edu.pe/css/images/Bienvenida01/Logotipo-UCV_Vcorta.jpg" alt="Logo" class="logo-esquina">
+
+  <h1>📘 Calculadora de Promedio Académico</h1>
+
+  <div class="contenedor">
+    <div class="unidad">
+      <h2>Primera Unidad</h2>
+      <label>PC1 (0.25): <input type="number" id="PC1" min="0" max="20"></label>
+      <label>CL1 (0.05): <input type="number" id="CL1" min="0" max="20"></label>
+      <label>INF1 (0.40): <input type="number" id="INF1" min="0" max="20"></label>
+      <label>EP1 (0.30): <input type="number" id="EP1" min="0" max="20"></label>
+    </div>
+
+    <div class="unidad">
+      <h2>Segunda Unidad</h2>
+      <label>PC2 (0.30): <input type="number" id="PC2" min="0" max="20"></label>
+      <label>INF2 (0.40): <input type="number" id="INF2" min="0" max="20"></label>
+      <label>EP2 (0.30): <input type="number" id="EP2" min="0" max="20"></label>
+    </div>
+
+    <div class="unidad">
+      <h2>Tercera Unidad</h2>
+      <label>PC3 (0.25): <input type="number" id="PC3" min="0" max="20"></label>
+      <label>CL2 (0.05): <input type="number" id="CL2" min="0" max="20"></label>
+      <label>INF3 (0.40)    : <input type="number" id="INF3" min="0" max="20"></label>
+      <label>EF (0.30): <input type="number" id="EF" min="0" max="20"></label>
+    </div>
+  </div>
+
+  <button onclick="calcularPromedio()">Calcular Promedio</button>
+
+  <div id="resultados" class="resultado"></div>
+
+  <script src="promedio.js"></script>
+  </div>
+  <a href="../index.html" class="volver">⬅ Volver al ciclo 4</a>
+  </div>
+</body>
+</html>
